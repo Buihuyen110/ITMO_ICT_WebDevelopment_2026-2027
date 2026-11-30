@@ -12,6 +12,8 @@
         <link rel="prev" href="../../lr1/report/">
       
       
+        <link rel="next" href="../../lr3/report/">
+      
       
         
       
@@ -620,6 +622,88 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Лабораторная работа №3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1033,6 +1117,7 @@ reviews = (
 )
 </code></pre>
 <p>Метод select_related() используется для загрузки связанных данных страны и туристической компании, а prefetch_related() — для получения изображений тура. Отзывы сортируются по дате публикации в обратном хронологическом порядке.</p>
+<p><img alt="Страница тура" src="../images/tour_detail.png" /></p>
 <h3 id="44">4.4. Создание и управление бронированиями</h3>
 <p>Бронирование доступно только авторизованным пользователям. В форме необходимо указать количество человек. При отправке заявки система проверяет корректность данных и наличие свободных мест.</p>
 <p>Для согласованного изменения количества свободных мест и создания бронирования используется транзакция базы данных. Блокировка записи тура позволяет избежать одновременного изменения доступного количества мест несколькими запросами.</p>
