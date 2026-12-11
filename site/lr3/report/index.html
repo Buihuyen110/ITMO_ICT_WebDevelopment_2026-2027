@@ -1,0 +1,1331 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Отчёт лабораторной работы №3 - Веб-программирование. Буй Тхук Хуен. Группа К3339</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no3" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Буй Тхук Хуен. Группа К3339" class="md-header__button md-logo" aria-label="Веб-программирование. Буй Тхук Хуен. Группа К3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Буй Тхук Хуен. Группа К3339
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Отчёт лабораторной работы №3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Буй Тхук Хуен. Группа К3339" class="md-nav__button md-logo" aria-label="Веб-программирование. Буй Тхук Хуен. Группа К3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Буй Тхук Хуен. Группа К3339
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Лабораторная работа №1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Лабораторная работа №2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Предметная область
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Проектирование базы данных
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Реализация серверной части
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Реализация серверной части">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-django-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Структура Django-проекта
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-django" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Модели Django
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-postgresql" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Миграции и PostgreSQL
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Реализация REST API
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Реализация REST API">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-serializers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Сериализаторы - Serializers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-viewset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Представления - ViewSet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-url" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Маршрутизация URL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 Проверка бизнес-правил и валидация данных
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 Вложенные запросы и связи между сущностями
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#46-crud-rest-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6 CRUD-операции и тестирование REST API
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Аналитические запросы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Аналитические запросы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1. Количество животных по отделам
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2. Животные в коммунальных вольерах
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3. Животные в одном здании
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4. Пустые вольеры
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#55" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.5. Животные, предоставленные в аренду
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#56" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.6. Итоговый отчёт по аренде
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Тестирование API
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Вывод
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Запуск программы
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no3">Отчёт лабораторной работы №3</h1>
+<h3 id="_1">Цель работы</h3>
+<p>Oвладеть практическими навыками по реализации REST API средствами Django REST Framework.</p>
+<p>Программное обеспечение: Python 3.6+, Django 3, Django REST Framework (DRF), PostgreSQL.</p>
+<h2 id="1">1. Предметная область</h2>
+<p><strong>Вариант 19 — «Зоопарк».</strong></p>
+<p>Разрабатываемая информационная система предназначена для учёта животных и организации их содержания в зоопарке.</p>
+<p>Система позволяет хранить сведения о животных и их видах, зонах естественного обитания, рационах питания, размещении в вольерах, сотрудниках, смотрителях и ветеринарах. Также предусмотрен учёт приобретения и аренды животных, дополнительных характеристик вольеров, зимовки птиц и зимней спячки животных.</p>
+<p>В системе учитывается история размещения животных и их взаимодействия с сотрудниками. На основе накопленных данных формируются аналитические запросы, позволяющие получать информацию о количестве животных по отделам, занятости вольеров и операциях аренды.</p>
+<h2 id="2">2. Проектирование базы данных</h2>
+<p>База данных разработана в соответствии с согласованной с преподавателем схемой предметной области.</p>
+<p>Полное описание сущностей, их атрибутов, ограничений и назначение таблиц приведено в отдельном документе: 
+https://docs.google.com/document/d/105tCGtz0UkeXMn3ycM4yFffzvCPKnFVqXAGDFLFiGHs/edit?usp=sharing</p>
+<p>Ниже представлена итоговая IDEF1X-модель базы данных, отражающая основные сущности и связи между ними.</p>
+<p><img alt="Базы данных" src="../images/db_idef1x.png" /></p>
+<h2 id="3">3. Реализация серверной части</h2>
+<h3 id="31-django-">3.1 Структура Django-проекта</h3>
+<p>Серверная часть приложения реализована на основе фреймворка Django и Django REST Framework. Проект разделён на конфигурационную часть config и приложение zoo, реализующее предметную область зоопарка.</p>
+<p>Проект состоит из конфигурационной части config и основного приложения zoo:</p>
+<pre><code>laboratory_work_3/
+├── config/
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+├── zoo/
+│   ├── migrations/
+│   ├── admin.py
+│   ├── models.py
+│   ├── serializers.py
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+│
+├── .env
+├── .gitignore
+└── manage.py
+</code></pre>
+<h3 id="32-django">3.2 Модели Django</h3>
+<p>Модели предметной области реализованы в файле zoo/models.py. Каждая модель Django соответствует сущности спроектированной базы данных.</p>
+<p>Основные группы моделей:
+- AnimalSpecies — справочник видов животных;
+- Animal — информация о животных;
+- HabitatZone — зоны естественного обитания;
+- DietType, Diet, AnimalDiet — типы и рационы питания, а также история назначения рационов;
+- Department, Building, Enclosure — отделы, здания и вольеры;
+- Feature, EnclosureFeature — дополнительные характеристики вольеров;
+- AnimalPlacement — история размещения животных в вольерах;
+- Employee, Keeper, Veterinarian — сотрудники, смотрители и ветеринары;
+- AnimalKeeper, AnimalVeterinarian — связи животных с сотрудниками;
+- Organization, AnimalRental, AnimalPurchase — организации, аренда и приобретение животных;
+- BirdWintering, AnimalHibernation — специальные сведения о зимовке птиц и спячке животных.</p>
+<p>Для связи моделей используются стандартные отношения Django ORM: ForeignKey, OneToOneField и ManyToManyField с промежуточными моделями.</p>
+<p>Например, каждое животное относится к определённому виду:</p>
+<pre><code>class Animal(models.Model):
+    species = models.ForeignKey(
+        AnimalSpecies,
+        on_delete=models.PROTECT,
+        related_name='animals'
+    )
+</code></pre>
+<p>Тогда один экземпляр AnimalSpecies может быть связан с несколькими объектами Animal, а через related_name='animals' можно получить животных определённого вида:</p>
+<pre><code>species.animals.all()
+</code></pre>
+<p>Для размещения животных используется отдельная модель AnimalPlacement. Она позволяет хранить не только текущий вольер, но и историю перемещений животного:</p>
+<pre><code>class AnimalPlacement(models.Model):
+    animal = models.ForeignKey(
+        Animal,
+        on_delete=models.PROTECT,
+        related_name='placements'
+    )
+    enclosure = models.ForeignKey(
+        Enclosure,
+        on_delete=models.PROTECT,
+        related_name='animal_placements'
+    )
+    start_placement = models.DateField()
+    end_placement = models.DateField(null=True, blank=True)
+</code></pre>
+<p>Наличие end_placement = NULL используется для определения текущего размещения животного.</p>
+<p>Связи «многие-ко-многим» также реализованы через отдельные промежуточные модели. Например, одно животное может обслуживаться несколькими смотрителями, а один смотритель может обслуживать нескольких животных. Для этого используется модель AnimalKeeper.</p>
+<p>Аналогичный принцип применяется для связи животных с ветеринарами через AnimalVeterinarian.</p>
+<p>Для ограничения удаления связанных объектов в критически важных отношениях используется on_delete=models.PROTECT. Это предотвращает удаление записи, если на неё существуют ссылки из других таблиц.</p>
+<p>В моделях также определены ограничения целостности данных. Например, для временных связей проверяется, что дата окончания не может быть раньше даты начала. Дополнительные ограничения позволяют поддерживать согласованность данных непосредственно на уровне базы данных.</p>
+<h3 id="33-postgresql">3.3 Миграции и PostgreSQL</h3>
+<p>В качестве СУБД проекта используется PostgreSQL. Подключение к базе данных настроено в файле config/settings.py через стандартный механизм Django DATABASES.</p>
+<p>Конфигурация использует переменные окружения для параметров подключения:</p>
+<pre><code>DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': os.getenv('DB_NAME'),
+        'USER': os.getenv('DB_USER'),
+        'PASSWORD': os.getenv('DB_PASSWORD'),
+        'HOST': os.getenv('DB_HOST', '127.0.0.1'),
+        'PORT': os.getenv('DB_PORT', '5432'),
+    }
+}
+</code></pre>
+<p>После реализации моделей была создана миграция приложения zoo:</p>
+<pre><code>python manage.py makemigrations zoo
+</code></pre>
+<p><img alt="makemigrations" src="../images/makemigration_zoo.png" /></p>
+<p>В результате была создана начальная миграция 0001_initial.py, содержащая создание основных сущностей базы данных, включая AnimalSpecies, Animal, Department, Building, Enclosure, AnimalPlacement, AnimalPurchase, AnimalRental, AnimalDiet и связанные таблицы.</p>
+<p>Для применения миграций использовалась команда:</p>
+<pre><code>python manage.py migrate
+</code></pre>
+<p><img alt="migrate" src="../images/migrate_zoo.png" /></p>
+<p>Тогда применены миграции стандартных приложений Django и приложения zoo, включая миграцию zoo.0001_initial.</p>
+<h2 id="4-rest-api">4. Реализация REST API</h2>
+<h3 id="41-serializers">4.1 Сериализаторы - Serializers</h3>
+<p>Для преобразования объектов Django ORM в JSON и обратно в приложении используются сериализаторы Django REST Framework. Они реализованы в файле zoo/serializers.py.</p>
+<p>Сериализаторы выполняют несколько основных задач:
+- преобразуют объекты моделей в JSON при выполнении GET-запросов;</p>
+<ul>
+<li>
+<p>преобразуют входные JSON-данные в объекты Django при POST, PUT и PATCH;</p>
+</li>
+<li>
+<p>выполняют проверку корректности передаваемых данных;</p>
+</li>
+<li>
+<p>позволяют формировать вложенные ответы для связанных сущностей.</p>
+</li>
+</ul>
+<p>Для большинства моделей используется стандартный ModelSerializer. Например, сериализатор вида животного содержит основные поля модели:</p>
+<pre><code>class AnimalSpeciesSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = AnimalSpecies
+        fields = '__all__'
+</code></pre>
+<p>Для реализации требования о получении связанных объектов были использованы вложенные сериализаторы. Например, при запросе информации о виде животного дополнительно возвращается список животных этого вида:</p>
+<pre><code>class AnimalSpeciesDetailSerializer(serializers.ModelSerializer):
+    animals = AnimalShortSerializer(many=True, read_only=True)
+
+    class Meta:
+        model = AnimalSpecies
+        fields = '__all__'
+</code></pre>
+<p>Поле animals использует related_name='animals', заданный в модели Animal. Параметр many=True указывает, что одному виду может соответствовать несколько животных.</p>
+<p>Аналогичный подход используется для реализации вложенного ответа для связи многие-ко-многим. Например, при запросе информации о рационе можно получить связанные назначения рациона животным:</p>
+<pre><code>class DietDetailSerializer(serializers.ModelSerializer):
+    animal_diets = AnimalDietNestedSerializer(
+        many=True,
+        read_only=True
+    )
+
+    class Meta:
+        model = Diet
+        fields = '__all__'
+</code></pre>
+<p>Кроме преобразования данных, сериализаторы используются для реализации валидации бизнес-правил. Например, для модели BirdWintering проверяется, что запись относится именно к птице:</p>
+<pre><code>def validate_animal(self, animal):
+    if animal.species.animal_class != AnimalSpecies.AnimalClass.BIRD:
+        raise serializers.ValidationError(
+            'Only birds can have wintering records.'
+        )
+    return animal
+</code></pre>
+<p>Для периода спячки дополнительно проверяется корректность дат:</p>
+<pre><code>def validate(self, attrs):
+    start = attrs.get('start_hibernation')
+    end = attrs.get('end_hibernation')
+
+    if start and end and end &lt; start:
+        raise serializers.ValidationError(
+            'end_hibernation must be greater than or equal to start_hibernation.'
+        )
+
+    return attrs
+
+</code></pre>
+<h3 id="42-viewset">4.2 Представления - ViewSet</h3>
+<p>Представления REST API реализованы в файле zoo/views.py с использованием Django REST Framework. Для основных сущностей приложения применён класс ModelViewSet, который предоставляет стандартные операции CRUD:</p>
+<ul>
+<li>
+<p>GET — получение списка объектов или отдельного объекта;</p>
+</li>
+<li>
+<p>POST — создание нового объекта;</p>
+</li>
+<li>
+<p>PUT — полное обновление объекта;</p>
+</li>
+<li>
+<p>PATCH — частичное обновление объекта;</p>
+</li>
+<li>
+<p>DELETE — удаление объекта.</p>
+</li>
+</ul>
+<p>Пример реализации представления для видов животных:</p>
+<pre><code>class AnimalSpeciesViewSet(viewsets.ModelViewSet):
+    queryset = AnimalSpecies.objects.all()
+    serializer_class = AnimalSpeciesSerializer
+
+    def get_serializer_class(self):
+        if self.action == 'retrieve':
+            return AnimalSpeciesDetailSerializer
+        return AnimalSpeciesSerializer
+</code></pre>
+<p>В данном случае для обычного списка видов используется AnimalSpeciesSerializer, а при получении конкретного вида (retrieve) используется AnimalSpeciesDetailSerializer. Это позволяет при запросе отдельного объекта дополнительно возвращать связанные данные о животных.</p>
+<p>Аналогичный механизм используется для модели Diet:</p>
+<pre><code>class DietViewSet(viewsets.ModelViewSet):
+    queryset = Diet.objects.all()
+    serializer_class = DietSerializer
+
+    def get_serializer_class(self):
+        if self.action == 'retrieve':
+            return DietDetailSerializer
+        return DietSerializer
+</code></pre>
+<p>Для остальных сущностей используются стандартные ModelViewSet с соответствующими queryset и сериализатором.</p>
+<h3 id="43-url">4.3 Маршрутизация URL</h3>
+<p>Маршрутизация URL реализована в файле zoo/urls.py с использованием DefaultRouter из Django REST Framework.</p>
+<pre><code>from rest_framework.routers import DefaultRouter
+
+router = DefaultRouter()
+
+router.register(
+    r'species',
+    AnimalSpeciesViewSet,
+    basename='species'
+)
+
+router.register(
+    r'animals',
+    AnimalViewSet,
+    basename='animals'
+)
+
+router.register(
+    r'diets',
+    DietViewSet,
+    basename='diets'
+)
+
+urlpatterns = router.urls
+
+</code></pre>
+<p>DefaultRouter автоматически формирует URL-маршруты для зарегистрированных ViewSet. Поэтому для каждой сущности не требуется отдельно создавать маршруты для GET, POST, PUT, PATCH и DELETE.</p>
+<p>В проекте зарегистрированы маршруты для основных сущностей предметной области, в том числе:</p>
+<ul>
+<li>
+<p>species — виды животных;</p>
+</li>
+<li>
+<p>animals — животные;</p>
+</li>
+<li>
+<p>habitat-zones — зоны обитания;</p>
+</li>
+<li>
+<p>diet-types — типы питания;</p>
+</li>
+<li>
+<p>diets — рационы;</p>
+</li>
+<li>
+<p>departments — отделы;</p>
+</li>
+<li>
+<p>buildings — здания;</p>
+</li>
+<li>
+<p>enclosures — вольеры;</p>
+</li>
+<li>
+<p>features — характеристики вольеров;</p>
+</li>
+<li>
+<p>animal-placements — размещение животных;</p>
+</li>
+<li>
+<p>employees — сотрудники;</p>
+</li>
+<li>
+<p>keepers — смотрители;</p>
+</li>
+<li>
+<p>veterinarians — ветеринары;</p>
+</li>
+<li>
+<p>bird-wintering — сведения о зимовке птиц;</p>
+</li>
+<li>
+<p>animal-hibernation — сведения о спячке животных.</p>
+</li>
+</ul>
+<p>Например, для animals автоматически доступны следующие операции:</p>
+<p>GET     /api/animals/
+POST    /api/animals/
+GET     /api/animals/{id}/
+PUT     /api/animals/{id}/
+PATCH   /api/animals/{id}/
+DELETE  /api/animals/{id}/</p>
+<h3 id="44-">4.4 Проверка бизнес-правил и валидация данных</h3>
+<p>Помимо стандартной проверки типов и обязательных полей, в серверной части реализована валидация бизнес-правил предметной области. Основная часть таких проверок выполняется на уровне сериализаторов Django REST Framework.</p>
+<p>Для записей о зимовке птиц проверяется соответствие животного классу BIRD. Это предотвращает создание записи о зимовке для животного другого класса.</p>
+<p>Для периода спячки реализована проверка последовательности дат:</p>
+<pre><code>def validate(self, attrs):
+    start = attrs.get('start_hibernation')
+    end = attrs.get('end_hibernation')
+
+    if start and end and end &lt; start:
+        raise serializers.ValidationError(
+            'end_hibernation must be greater than or equal to start_hibernation.'
+        )
+
+    return attrs
+</code></pre>
+<p>Аналогичные проверки периода действия реализованы для связанных сущностей:</p>
+<ul>
+<li>
+<p>AnimalDiet — период действия рациона;</p>
+</li>
+<li>
+<p>AnimalPlacement — период размещения животного;</p>
+</li>
+<li>
+<p>AnimalKeeper — период работы смотрителя с животным;</p>
+</li>
+<li>
+<p>AnimalVeterinarian — период обслуживания животного ветеринаром;</p>
+</li>
+<li>
+<p>AnimalRental — период аренды животного.</p>
+</li>
+</ul>
+<p>Также проверяется корректность ссылок на связанные объекты. Например, при создании объекта с внешним ключом нельзя указать несуществующий идентификатор связанной сущности.</p>
+<p>Для сохранения ссылочной целостности в моделях используются ограничения PROTECT. Поэтому удаление объекта, на который ссылаются другие записи, не допускается при наличии зависимых данных.</p>
+<h3 id="45">4.5 Вложенные запросы и связи между сущностями</h3>
+<p>Для отображения связанных объектов в REST API были реализованы вложенные сериализаторы. Это позволяет получать информацию о сущности вместе с объектами, связанными с ней отношениями 1:N и M:N.</p>
+<p>Для связи один-ко-многим в модели Animal с моделью AnimalSpecies используется параметр related_name='animals'. Благодаря этому при запросе конкретного вида можно получить список всех животных данного вида.</p>
+<p>Пример запроса:</p>
+<pre><code>GET /api/species/{id}/
+</code></pre>
+<p>В ответе помимо информации о виде возвращается вложенный список связанных животных.</p>
+<p>Для связи многие-ко-многим используется промежуточная модель. Например, модель AnimalDiet связывает животных и рационы. При запросе конкретного рациона можно получить связанные назначения этого рациона животным:</p>
+<p>GET /api/diets/{id}/</p>
+<h3 id="46-crud-rest-api">4.6 CRUD-операции и тестирование REST API</h3>
+<p>После реализации моделей, сериализаторов, представлений и маршрутизации была выполнена проверка работы REST API.</p>
+<p>Для основных сущностей были протестированы стандартные CRUD-операции:</p>
+<p>GET — получение списка объектов и отдельного объекта;</p>
+<p>POST — создание новой записи;</p>
+<p>PUT — полное обновление существующей записи;</p>
+<p>PATCH — частичное обновление записи;</p>
+<p>DELETE — удаление записи.</p>
+<p>Например, для работы с животными используются следующие запросы:</p>
+<p>GET     /api/animals/
+GET     /api/animals/{id}/
+POST    /api/animals/
+PUT     /api/animals/{id}/
+PATCH   /api/animals/{id}/
+DELETE  /api/animals/{id}/</p>
+<p>При тестировании проверялись как успешные запросы с корректными данными, так и запросы с некорректными значениями. В последнем случае API возвращает сообщение об ошибке и не сохраняет некорректные данные.</p>
+<p>Также были проверены вложенные GET-запросы для связей 1:N и M:N, рассмотренные в предыдущем разделе.</p>
+<h2 id="5">5. Аналитические запросы</h2>
+<h3 id="51">5.1. Количество животных по отделам</h3>
+<p>Первый запрос определяет общее количество животных для каждого отдела зоопарка.</p>
+<pre><code>from django.db.models import Count
+
+departments = Department.objects.annotate(
+    animal_count=Count(
+        'buildings__enclosures__animal_placements',
+        filter=Q(
+            buildings__enclosures__animal_placements__end_placement__isnull=True
+        ),
+        distinct=True
+    )
+)
+
+for department in departments:
+    print(
+        department.name_department,
+        department.animal_count
+    )
+
+</code></pre>
+<p>В запросе учитываются только актуальные размещения животных, у которых end_placement не указан. Параметр distinct=True позволяет избежать повторного подсчёта одного животного при наличии нескольких связанных записей.</p>
+<p>В запросе учитываются только актуальные размещения животных, у которых end_placement не указан. Параметр distinct=True позволяет избежать повторного подсчёта одного животного при наличии нескольких связанных записей.</p>
+<p>Результат запроса:</p>
+<p><img alt="query1" src="../images/query1.png" /></p>
+<h3 id="52">5.2. Животные в коммунальных вольерах</h3>
+<p>Второй запрос выводит всех животных, которые в данный момент находятся в вольерах типа COMMUNAL.</p>
+<pre><code>communal_animals = Animal.objects.filter(
+    placements__enclosure__type_enclosure='COMMUNAL',
+    placements__end_placement__isnull=True
+).distinct()
+
+for animal in communal_animals:
+    placement = animal.placements.filter(
+        enclosure__type_enclosure='COMMUNAL',
+        end_placement__isnull=True
+    ).first()
+
+    print(
+        animal.id_animal,
+        animal.name_animal,
+        placement.enclosure.num_enclosure
+    )
+
+</code></pre>
+<p>Связь с вольером выполняется через AnimalPlacement. Дополнительная проверка end_placement__isnull=True позволяет учитывать только текущее размещение животного.</p>
+<p>Результат запроса:</p>
+<p><img alt="query2" src="../images/query2.png" /></p>
+<h3 id="53">5.3. Животные в одном здании</h3>
+<p>Третий запрос позволяет для заданного животного определить других животных, находящихся в том же здании.</p>
+<p>Сначала определяется текущее размещение заданного животного, после чего через связанный вольер определяется здание:
+Третий запрос позволяет для заданного животного определить других животных, находящихся в том же здании.</p>
+<p>Сначала определяется текущее размещение заданного животного, после чего через связанный вольер определяется здание:</p>
+<pre><code>animal = Animal.objects.get(id_animal=1)
+
+placement = animal.placements.filter(
+    end_placement__isnull=True
+).select_related(
+    'enclosure__building'
+).first()
+
+building = placement.enclosure.building
+</code></pre>
+<p>После определения здания выбираются все другие животные, имеющие актуальное размещение в любом вольере этого здания:</p>
+<pre><code>animals_in_building = Animal.objects.filter(
+    placements__enclosure__building=building,
+    placements__end_placement__isnull=True
+).exclude(
+    id_animal=animal.id_animal
+).distinct()
+
+for other_animal in animals_in_building:
+    print(
+        other_animal.id_animal,
+        other_animal.name_animal
+    )
+</code></pre>
+<p>Запрос учитывает все вольеры здания, а не только тот вольер, в котором находится выбранное животное.</p>
+<p>Результат запроса:</p>
+<p><img alt="query3" src="../images/query3.png" /></p>
+<h3 id="54">5.4. Пустые вольеры</h3>
+<p>Четвёртый запрос определяет вольеры, в которых в настоящее время нет животных.</p>
+<p>Сначала выбираются вольеры, имеющие актуальные размещения:</p>
+<pre><code>occupied_enclosures = Enclosure.objects.filter(
+    animal_placements__end_placement__isnull=True
+)
+</code></pre>
+<p>Затем из общего списка исключаются занятые вольеры:</p>
+<pre><code>empty_enclosures = Enclosure.objects.exclude(
+    id_enclosure__in=occupied_enclosures
+)
+
+list(empty_enclosures.values(
+    'id_enclosure',
+    'num_enclosure',
+    'type_enclosure',
+    'building__name_building'
+))
+</code></pre>
+<p>В результате были найдены пустые вольеры:</p>
+<p>A-01 — коммунальный;</p>
+<p>H-02 — индивидуальный.</p>
+<p>Результат запроса:
+<img alt="query4" src="../images/query4.png" /></p>
+<h3 id="55">5.5. Животные, предоставленные в аренду</h3>
+<p>Пятый запрос анализирует данные об аренде животных и для каждой организации определяет количество предоставленных животных и общую стоимость аренды.</p>
+<p>Для группировки данных по организации используется values() совместно с annotate():</p>
+<pre><code>from django.db.models import Count, Sum
+
+rental_statistics = AnimalRental.objects.values(
+    'organization__name_organization'
+).annotate(
+    animal_count=Count('animal', distinct=True),
+    total_cost=Sum('cost_rental')
+).order_by(
+    'organization__name_organization'
+)
+</code></pre>
+<p>Результат содержит для каждой организации:
+- название организации;
+- количество предоставленных в аренду животных;
+- общую стоимость аренды.</p>
+<p>Результат запроса:</p>
+<p><img alt="query5" src="../images/query5.png" /></p>
+<h3 id="56">5.6. Итоговый отчёт по аренде</h3>
+<p>Последний запрос формирует расширенный аналитический отчёт по предоставленным животным. Данные группируются по классу животных и организации, после чего рассчитываются количество животных и стоимость аренды.</p>
+<p>Группировка по классу животного выполняется через связанную модель AnimalSpecies:</p>
+<pre><code>rental_report = AnimalRental.objects.values(
+    'animal__species__animal_class',
+    'organization__name_organization'
+).annotate(
+    animal_count=Count('animal', distinct=True),
+    total_cost=Sum('cost_rental')
+).order_by(
+    'animal__species__animal_class',
+    'organization__name_organization'
+)
+</code></pre>
+<p>На основании полученных данных формируется итоговая информация:</p>
+<ul>
+<li>
+<p>количество арендованных животных по классу;</p>
+</li>
+<li>
+<p>стоимость аренды по классу;</p>
+</li>
+<li>
+<p>количество животных по организации;</p>
+</li>
+<li>
+<p>стоимость аренды по организации;</p>
+</li>
+<li>
+<p>общая стоимость всех аренд.</p>
+</li>
+</ul>
+<p>Для получения общей суммы используется агрегат Sum:</p>
+<pre><code>overall_total = AnimalRental.objects.aggregate(
+    total=Sum('cost_rental')
+)['total']
+</code></pre>
+<p>Таким образом, данный запрос позволяет получить сводный отчёт как в разрезе отдельных классов и организаций, так и по всей системе аренды.</p>
+<p>Результат запроса:</p>
+<p><img alt="query6" src="../images/query6.png" /></p>
+<h2 id="6-api">6. Тестирование API</h2>
+<p>В процессе тестирования были проверены следующие HTTP-методы:</p>
+<ul>
+<li>GET — получение списка объектов и отдельного объекта;</li>
+<li>POST — создание нового объекта;</li>
+<li>PUT — полное обновление существующего объекта;</li>
+<li>PATCH — частичное обновление объекта;</li>
+<li>DELETE — удаление объекта.</li>
+</ul>
+<p><strong>Получение данных</strong></p>
+<p>Сначала была проверена операция GET. Запрос к endpoint сущности позволяет получить список существующих объектов. При обращении к URL конкретного объекта возвращается информация только о выбранной записи.</p>
+<p><img alt="GET" src="../images/get_1.png" /></p>
+<p><img alt="GET" src="../images/get_2.png" /></p>
+<p><strong>Создание объекта</strong></p>
+<p>Для проверки создания новой записи использовался метод POST.</p>
+<p><img alt="POST" src="../images/post_1.png" /></p>
+<p><img alt="POST" src="../images/post_2.png" /></p>
+<p><img alt="POST" src="../images/post_3.png" /></p>
+<p>После выполнения запроса сервер возвращал созданный объект с присвоенным идентификатором, что подтверждает успешное сохранение данных в базе данных.</p>
+<p><strong>Полное обновление объекта</strong></p>
+<p>Для проверки полного обновления использовался метод PUT. В запросе передавались все необходимые поля существующего объекта.</p>
+<p><img alt="PUT" src="../images/put.png" /></p>
+<p>После выполнения запроса данные объекта были полностью заменены переданными значениями.</p>
+<p><strong>Частичное обновление объекта</strong></p>
+<p>Метод PATCH использовался для проверки частичного изменения данных. В отличие от PUT, при выполнении PATCH передавалось только изменяемое поле или набор полей.</p>
+<p><img alt="PATCH" src="../images/patch.png" /></p>
+<p>После выполнения запроса остальные данные объекта сохранялись без изменений.</p>
+<p><strong>Удаление объекта</strong></p>
+<p>Для проверки удаления использовался метод DELETE. </p>
+<p><img alt="DELETE" src="../images/delete.png" /></p>
+<p>После успешного выполнения запроса объект удалялся из базы данных и переставал возвращаться при последующих GET-запросах.</p>
+<h2 id="7">7. Вывод</h2>
+<p>В ходе выполнения лабораторной работы была реализована серверная часть приложения для управления данными зоопарка с использованием <strong>Django</strong>, <strong>Django REST Framework</strong> и <strong>PostgreSQL</strong>.</p>
+<p>В рамках работы была реализована реляционная модель предметной области, включающая информацию о животных, видах, отделах, зданиях, вольерах, рационе питания, сотрудниках, организациях и аренде животных. Между сущностями были реализованы необходимые связи и ограничения целостности данных.</p>
+<h2 id="_2">Запуск программы</h2>
+<p>Для запуска серверной части приложения необходимо установить зависимости проекта и настроить подключение к PostgreSQL. Параметры подключения к базе данных хранятся в переменных окружения и не указываются непосредственно в исходном коде.</p>
+<p>Перед первым запуском необходимо применить миграции:</p>
+<pre><code>python manage.py makemigrations
+python manage.py migrate
+</code></pre>
+<p>После успешного применения миграций сервер Django запускается командой:</p>
+<pre><code>python manage.py runserver
+</code></pre>
+<p>По умолчанию приложение доступно по адресу: </p>
+<pre><code>http://127.0.0.1:8000/
+</code></pre>
+<p>REST API доступен через соответствующие маршруты, например:</p>
+<pre><code>http://127.0.0.1:8000/api/animals/
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
