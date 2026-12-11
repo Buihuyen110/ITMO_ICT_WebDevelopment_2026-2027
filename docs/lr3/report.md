@@ -642,11 +642,7 @@ overall_total = AnimalRental.objects.aggregate(
 
 Результат запроса:
 
-![query6](images/query6_1.png)
-
-![query6](images/query6_2.png)
-
-![query6](images/query6_3.png)
+![query6](images/query6.png)
 
 ## 6. Тестирование API
 В процессе тестирования были проверены следующие HTTP-методы:
@@ -664,8 +660,6 @@ overall_total = AnimalRental.objects.aggregate(
 ![GET](images/get_1.png)
 
 ![GET](images/get_2.png)
-
-![GET](images/get_3.png)
 
 **Создание объекта**
 
