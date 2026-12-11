@@ -1,3 +1,4 @@
+from django.urls import path
 from rest_framework.routers import DefaultRouter
 
 from .views import (
@@ -23,10 +24,18 @@ from .views import (
     OrganizationViewSet,
     AnimalPurchaseViewSet,
     AnimalRentalViewSet,
+    AnimalsByDepartmentView,
+    CommunalAnimalsView,
+    AnimalsInSameBuildingView,
+    EmptyEnclosuresView,
+    RentalsByZooView,
+    RentalReportView,
 )
+
 
 router = DefaultRouter()
 
+# CRUD API
 router.register(r'species', AnimalSpeciesViewSet, basename='species')
 router.register(r'habitat-zones', HabitatZoneViewSet, basename='habitat-zone')
 router.register(r'animals', AnimalViewSet, basename='animal')
@@ -102,4 +111,39 @@ router.register(
     basename='animal-rental'
 )
 
-urlpatterns = router.urls
+
+# Analytical API
+analytics_urlpatterns = [
+    path(
+        'analytics/animals-by-department/',
+        AnimalsByDepartmentView.as_view(),
+        name='animals-by-department'
+    ),
+    path(
+        'analytics/communal-animals/',
+        CommunalAnimalsView.as_view(),
+        name='communal-animals'
+    ),
+    path(
+        'analytics/animals-in-same-building/<int:animal_id>/',
+        AnimalsInSameBuildingView.as_view(),
+        name='animals-in-same-building'
+    ),
+    path(
+        'analytics/empty-enclosures/',
+        EmptyEnclosuresView.as_view(),
+        name='empty-enclosures'
+    ),
+    path(
+        'analytics/rentals-by-zoo/',
+        RentalsByZooView.as_view(),
+        name='rentals-by-zoo'
+    ),
+    path(
+        'analytics/rental-report/',
+        RentalReportView.as_view(),
+        name='rental-report'
+    ),
+]
+
+urlpatterns = router.urls + analytics_urlpatterns

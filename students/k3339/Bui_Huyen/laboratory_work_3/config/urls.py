@@ -16,12 +16,11 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import include, path
-from django.http import HttpResponse
 
 urlpatterns = [
-    path('', lambda request: HttpResponse(
-        "Zoo Management System API"
-    )),
     path('admin/', admin.site.urls),
     path('api/', include('zoo.urls')),
+    path('api-auth/', include('rest_framework.urls')),
+    path('auth/', include('djoser.urls')),
+    path('auth/', include('djoser.urls.authtoken')),
 ]
