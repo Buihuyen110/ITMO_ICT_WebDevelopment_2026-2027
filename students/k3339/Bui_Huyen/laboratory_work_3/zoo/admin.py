@@ -24,6 +24,7 @@ from .models import (
     Organization,
     AnimalPurchase,
     AnimalRental,
+    ZooSystemSettings
 )
 
 
@@ -224,3 +225,15 @@ class AnimalRentalAdmin(admin.ModelAdmin):
     )
     list_filter = ('direction', 'partner')
     search_fields = ('animal__name', 'partner__name_org')
+
+
+@admin.register(ZooSystemSettings)
+class ZooSystemSettingsAdmin(admin.ModelAdmin):
+    list_display = ('zoo_name', 'timezone', 'currency', 'updated_at')
+    readonly_fields = ('updated_at',)
+
+    def has_add_permission(self, request):
+        return not ZooSystemSettings.objects.exists()
+
+    def has_delete_permission(self, request, obj=None):
+        return False

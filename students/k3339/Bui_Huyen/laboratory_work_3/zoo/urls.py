@@ -24,16 +24,19 @@ from .views import (
     OrganizationViewSet,
     AnimalPurchaseViewSet,
     AnimalRentalViewSet,
+    AdminUserViewSet,
     AnimalsByDepartmentView,
     CommunalAnimalsView,
     AnimalsInSameBuildingView,
     EmptyEnclosuresView,
     RentalsByZooView,
     RentalReportView,
+    ZooSystemSettingsView
 )
 
 
 router = DefaultRouter()
+router.register(r'users', AdminUserViewSet, basename='admin-user')
 
 # CRUD API
 router.register(r'species', AnimalSpeciesViewSet, basename='species')
@@ -144,6 +147,10 @@ analytics_urlpatterns = [
         RentalReportView.as_view(),
         name='rental-report'
     ),
+    path('system-settings/', 
+        ZooSystemSettingsView.as_view(), 
+        name='system-settings'),
 ]
+
 
 urlpatterns = router.urls + analytics_urlpatterns

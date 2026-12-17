@@ -707,3 +707,56 @@ class AnimalRental(models.Model):
             ),
         ]
 
+class ZooSystemSettings(models.Model):
+    """Единая запись настроек приложения ZooCare."""
+    zoo_name = models.CharField(max_length=150, default='ZooCare')
+    zoo_address = models.CharField(max_length=500, blank=True, default='')
+    contact_email = models.EmailField(blank=True, default='')
+    contact_phone = models.CharField(max_length=40, blank=True, default='')
+    timezone = models.CharField(
+        max_length=64,
+        choices=[
+            ('America/Los_Angeles', 'UTC-08:00 — Los Angeles (standard)'),
+            ('America/Denver', 'UTC-07:00 — Denver (standard)'),
+            ('America/Chicago', 'UTC-06:00 — Chicago (standard)'),
+            ('America/New_York', 'UTC-05:00 — New York (standard)'),
+            ('Europe/London', 'UTC+00:00 — London (standard)'),
+            ('UTC', 'UTC+00:00 — UTC'),
+            ('Europe/Berlin', 'UTC+01:00 — Berlin (standard)'),
+            ('Europe/Moscow', 'UTC+03:00 — Moscow'),
+            ('Asia/Dubai', 'UTC+04:00 — Dubai'),
+            ('Asia/Kolkata', 'UTC+05:30 — New Delhi'),
+            ('Asia/Bangkok', 'UTC+07:00 — Bangkok'),
+            ('Asia/Ho_Chi_Minh', 'UTC+07:00 — Ho Chi Minh City'),
+            ('Asia/Shanghai', 'UTC+08:00 — Shanghai'),
+            ('Asia/Tokyo', 'UTC+09:00 — Tokyo'),
+            ('Australia/Sydney', 'UTC+10:00 — Sydney (standard)'),
+        ],
+        default='Europe/Moscow',
+    )
+    date_format = models.CharField(
+        max_length=20,
+        choices=[('DD.MM.YYYY', 'DD.MM.YYYY'), ('YYYY-MM-DD', 'YYYY-MM-DD'), ('MM/DD/YYYY', 'MM/DD/YYYY')],
+        default='DD.MM.YYYY',
+    )
+    currency = models.CharField(
+        max_length=3,
+        choices=[('RUB', 'RUB'), ('USD', 'USD'), ('EUR', 'EUR')],
+        default='RUB',
+    )
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        db_table = 'zoo_system_settings'
+        verbose_name = 'Настройки системы'
+        verbose_name_plural = 'Настройки системы'
+
+    def save(self, *args, **kwargs):
+        self.pk = 1
+        super().save(*args, **kwargs)
+
+
+    @classmethod
+    def load(cls):
+        obj, _ = cls.objects.get_or_create(pk=1)
+        return obj
